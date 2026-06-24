@@ -2,7 +2,7 @@ import express from "express";
 import type { Request, Response } from "express";
 
 const app = express();
-const PORT = 3001;
+const PORT = 4000;
 
 app.use(express.json());
 
